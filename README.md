@@ -1,34 +1,79 @@
 # Hi, I'm Trisha Anil Thepale 👋
 
-**Second-year Computer Science Engineering student** passionate about AI/ML, software development, and problem solving.
+### Aspiring AI/ML Engineer | B.Tech Computer Science Engineering
 
-I'm working toward becoming an **AI/ML Engineer**, with a focus on building real projects, strong DSA fundamentals, and clear communication.
+I'm a second-year Computer Science Engineering student interested in Artificial Intelligence, Machine Learning, and Software Development.
 
-## 🔭 Currently
-- Pursuing an Honors track in AI/ML
-- Learning NumPy, Pandas, and machine learning fundamentals
-- Practising DSA daily
-- Building projects that combine AI with real-world problems
+I believe in learning through implementation, strengthening programming fundamentals, and building technology that addresses real-world problems.
 
-## 🛠️ Skills
-**Languages:** C++, Python, Java, C, SQL, JavaScript, HTML/CSS
-**AI/ML (learning):** NumPy, Pandas, scikit-learn
-**Tools:** Git, GitHub, VS Code
+---
 
-## 📌 Featured Projects
-- **[SIH 2026 Prototype](https://github.com/trisha10-ui/SIH_2026_PROTOTYPE)**: An AI-based real-time stress & trauma assessment module for victims/complainants (Smart India Hackathon 2026)
-- **[AI Usage Analyzer](https://github.com/trisha10-ui/SL-Mini-Project-AI-Usage-Analyzer)**: Analyses the impact of AI on students and professionals (Software Lab-I mini project)
-- **[AIML Honors](https://github.com/trisha10-ui/AIML-HONOR)**: Notes, code, and work from my AI/ML Honors course
-- **[DSA_In_java_Cpp_Python_with_leetcode_gfg_hackerrank](https://github.com/trisha10-ui/DSA_In_java_Cpp_Python_with_leetcode_gfg_hackerrank))**: My DSA logic practice journey using               LeetCode,geeks for geeks and hackerrank.
+## 👩‍💻 About Me
 
-<h2>📈 GitHub Streak</h2>
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning through Honors coursework.
+- 💻 Practicing Data Structures and Algorithms using C++ and python, java.
+- 🐍 Developing my Python programming skills for AI/ML and software development.
+- ⌨️ Prompt Engineering and GenAI.
+- 🗄️ Learning database management and MySQL.
+- 🚀 Working on practical projects, including NeuraSakhi.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=trisha10-ui&theme=tokyonight&hide_border=true" alt="Trisha's GitHub streak" />
-</p>
+## 🛠️ Technical Skills
 
-## 📫 Connect with me
-- Email: trishathepale1016@gmail.com
-- LinkedIn: www.linkedin.com/in/trisha-thepale-a8a668300
+| Category | Technologies |
+|---|---|
+| Programming | C++, Python, Java |
+| Web Development | HTML, CSS, JavaScript |
+| Database | SQL, MySQL |
+| Development Tools | Git, GitHub, VS Code |
+| AI/ML Learning | NumPy, Pandas, Sckitlearn, Machine Learning fundamentals |
 
-> *"Every project I build teaches me something new."*
+*Skills are at different stages of learning and practical experience.*
+
+## 🚀 Featured Projects
+
+### 1. [NeuraSakhi – SIH 2026 Prototype](https://github.com/trisha10-ui/SIH_Prototype_V1)
+An ongoing team project exploring stress assessment and escalation workflows for a public-service support system. The current prototype includes keyword-based scoring and an officer dashboard.
+
+### 2. [DSA Practice](https://github.com/trisha10-ui/DSA_In_java_Cpp_Python_with_leetcode_gfg_hackerrank)
+A collection of programming and problem-solving exercises from LeetCode, GeeksforGeeks, and other coding platforms.
+
+### 3. [AI/ML Honors](https://github.com/trisha10-ui/AIML-HONOR)
+Academic assignments, practical implementations, learning resources, and an ongoing precision agriculture project.
+
+### 4. [C++ Learning Journey](https://github.com/trisha10-ui/cpp-basic-to-master-journey)
+A collection of C++ programming exercises covering fundamentals, functions, arrays, loops, strings, and object-oriented programming.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python programming
+- Data Structures and Algorithms
+- Database Management Systems and MySQL
+- NumPy,Pandas and Sckitlearn
+- Machine Learning fundamentals
+- Software development practices
+
+## 🎯 Career Goals
+
+My long-term goal is to become an AI/ML Engineer capable of designing, developing, and deploying practical intelligent applications.
+
+I am currently focused on:
+
+- Building strong programming and problem-solving fundamentals.
+- Developing independent software and AI/ML projects.
+- Understanding the complete software development lifecycle.
+- Gaining hands-on experience through internships and collaborative projects.
+- Improving technical communication and engineering skills.
+
+## 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/trisha-anil-thepale-a8a668300/)
+- [LeetCode](https://leetcode.com/u/trishaanilthepale1006/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/trisha10ui)
+- [Hackerrank](https://www.hackerrank.com/profile/25thepaleta)
+
+---
+
+*Learning consistently. Building practically. Growing as an engineer.*
